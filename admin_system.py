@@ -1,5 +1,5 @@
 admins=["Ahmed","khaled","mohammed","hamad","aziz"]
-
+#tasting code
 name=input("Enter your name : ")
 if name in admins:
   print(f"welcome {name} you are admin ")
@@ -33,4 +33,5 @@ else:
     
     
   
+
     
